@@ -47,10 +47,12 @@ footer div{max-width:760px;margin:0 auto;padding:24px}
 <p><strong>NFC.</strong> Used to read the ID of your Lock-in tag (or compatible NFC sticker) when you tap it, to start or end a focus session. No other data is written to or read from the tag.</p>
 <p><strong>Notifications (POST_NOTIFICATIONS, optional).</strong> Used for session reminders and status notifications. You can refuse this permission; the app still works.</p>
 <p><strong>List of installed apps.</strong> Lock-in reads the names and icons of apps installed on your phone so you can choose which ones to block. This list is used only on the device.</p>
+<p><strong>Device administrator (optional).</strong> If you turn it on, Lock-in uses Android's device administrator permission for one purpose only: to prevent the app from being uninstalled while a focus session is active. Lock-in does not use it to lock, wipe or change any setting on your phone, and it collects no data through it. You can turn it off at any time in your phone's Settings when no session is running.</p>
+<p><strong>Foreground service, full-screen notifications and exact alarms.</strong> Lock-in runs a foreground service with a visible status notification while it is protecting a session, shows full-screen reminders (&ldquo;anchors&rdquo;) at moments you choose, and schedules exact alarms for those reminders and to re-lock after an emergency break. These functions run entirely on your device and involve no data collection.</p>
 <h2>3. Data sharing and selling</h2>
 <p>We do not share, sell, rent or trade any information. The app contains no advertising, no analytics and no third-party tracking SDKs.</p>
 <h2>4. Internet access</h2>
-<p>Lock-in does not need an internet connection to work and does not transmit your data over the internet.</p>
+<p>Lock-in does not need an internet connection to work. By default the app does not connect to any server and does not transmit your data over the internet.</p>
 <h2>5. Data retention and deletion</h2>
 <p>All data stays on your device until you delete it. You can delete everything at any time by clearing the app's storage (Settings → Apps → Lock-in → Storage → Clear storage) or by uninstalling the app. Because we hold no copy, there is nothing for us to delete on our side.</p>
 <h2>6. Children</h2>
