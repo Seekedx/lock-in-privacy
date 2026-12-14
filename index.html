@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacy Policy — Lock-in</title>
+<meta name="description" content="Privacy policy for the Lock-in NFC focus blocker app for Android.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Inter+Tight:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#F7F5F2;--ink:#111111;--grey:#8A8784;--line:#E8E4DF;--sand:#B8A089}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.65 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header{border-bottom:1px solid var(--line)}
+.bar{max-width:760px;margin:0 auto;padding:22px 24px;display:flex;align-items:center;gap:12px}
+.mark{width:34px;height:34px;border-radius:9px;background:var(--ink);display:grid;place-items:center}
+.mark span{width:20px;height:20px;border:2px solid var(--sand);border-radius:50%}
+.brand{font:700 20px/1 "Inter Tight",Inter,sans-serif;letter-spacing:-.3px}
+main{max-width:760px;margin:0 auto;padding:40px 24px 80px}
+h1{font:700 clamp(34px,6vw,48px)/1.05 "Inter Tight",Inter,sans-serif;letter-spacing:-1.2px;margin:0 0 18px}
+h2{font:700 22px/1.25 "Inter Tight",Inter,sans-serif;letter-spacing:-.3px;margin:44px 0 10px;padding-top:20px;border-top:1px solid var(--line)}
+p{margin:0 0 14px}strong{font-weight:600}
+.ph{background:rgba(184,160,137,.22);border-radius:4px;padding:0 4px;font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:.88em}
+.tw{overflow-x:auto;margin:8px 0 18px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600;color:var(--grey);font-size:13px;text-transform:uppercase;letter-spacing:.6px}
+footer{border-top:1px solid var(--line);color:var(--grey);font-size:14px}
+footer div{max-width:760px;margin:0 auto;padding:24px}
+@media (prefers-color-scheme:dark){:root{--cream:#161616;--ink:#F7F5F2;--line:#2A2827;--grey:#A39F9A}.mark{background:#F7F5F2}}
+</style></head><body>
+<header><div class="bar"><div class="mark"><span></span></div><div class="brand">Lock-in</div></div></header>
+<main>
+<h1>Privacy Policy — Lock-in</h1>
+<p><strong>Effective date:</strong> 14 December 2026</p>
+<p><strong>Developer:</strong> Kain Geerinckx, Belgium</p>
+<p><strong>Contact:</strong> <a href="mailto:kaingeerinckx@hotmail.com">kaingeerinckx@hotmail.com</a></p>
+<p>Lock-in ("the app", "we") is an Android focus app that blocks distracting apps until you tap your phone on your Lock-in NFC tag. This policy explains what information the app handles and why. The short version: <strong>Lock-in works entirely on your device. We do not collect, store on our servers, sell or share any personal data.</strong></p>
+<h2>1. Information the app processes on your device</h2>
+<p>To work, Lock-in stores and processes the following information <strong>only locally on your phone</strong>:</p>
+<div class="tw"><table><thead><tr><th>Information</th><th>Why it is needed</th><th>Where it stays</th></tr></thead><tbody>
+<tr><td>Your profiles (e.g. Deep Work, Family Time, Sleep) and the list of apps you chose to block</td><td>To know which apps to lock</td><td>On your device only</td></tr>
+<tr><td>The ID of your paired NFC tag</td><td>To recognise your own Lock-in tag when you tap it</td><td>On your device only</td></tr>
+<tr><td>Session times (start, end, duration), streaks and weekly focus totals</td><td>To show your timer and statistics</td><td>On your device only</td></tr>
+<tr><td>Settings such as emergency-unlock count and reminder preferences</td><td>To make the app behave the way you chose</td><td>On your device only</td></tr>
+</tbody></table></div>
+<p>This information is not sent to us or to anyone else. There is no account, no sign-up and no cloud sync.</p>
+<h2>2. Permissions and how they are used</h2>
+<p><strong>Accessibility service (BIND_ACCESSIBILITY_SERVICE).</strong> Lock-in uses Android's AccessibilityService API for one narrow purpose: to detect <em>which app</em> has just opened (its package name) so that, if it is on your blocked list during an active session, Lock-in can cover it with the Lock-in lock screen. Lock-in does <strong>not</strong> read, record, store or transmit the content of your screen, the text you type, passwords, messages or any other information from other apps. Lock-in is not an accessibility tool for people with disabilities; you must turn this service on yourself, and you can turn it off at any time in your phone's Settings → Accessibility.</p>
+<p><strong>Usage access (PACKAGE_USAGE_STATS).</strong> Used to determine which app is currently in the foreground, as a reliable backup for blocking. Usage data is read on the device only and is never stored outside the app or transmitted.</p>
+<p><strong>NFC.</strong> Used to read the ID of your Lock-in tag (or compatible NFC sticker) when you tap it, to start or end a focus session. No other data is written to or read from the tag.</p>
+<p><strong>Notifications (POST_NOTIFICATIONS, optional).</strong> Used for session reminders and status notifications. You can refuse this permission; the app still works.</p>
+<p><strong>List of installed apps.</strong> Lock-in reads the names and icons of apps installed on your phone so you can choose which ones to block. This list is used only on the device.</p>
+<h2>3. Data sharing and selling</h2>
+<p>We do not share, sell, rent or trade any information. The app contains no advertising, no analytics and no third-party tracking SDKs.</p>
+<h2>4. Internet access</h2>
+<p>Lock-in does not need an internet connection to work and does not transmit your data over the internet.</p>
+<h2>5. Data retention and deletion</h2>
+<p>All data stays on your device until you delete it. You can delete everything at any time by clearing the app's storage (Settings → Apps → Lock-in → Storage → Clear storage) or by uninstalling the app. Because we hold no copy, there is nothing for us to delete on our side.</p>
+<h2>6. Children</h2>
+<p>Lock-in is not directed at children under 13 and we do not knowingly collect personal information from children.</p>
+<h2>7. Security</h2>
+<p>Because your data never leaves your device, it is protected by your phone's own security (screen lock, encryption). We recommend keeping your device's screen lock enabled.</p>
+<h2>8. Your rights (GDPR)</h2>
+<p>If you are in the EU/EEA, you have the right to access, correct and delete your personal data. As all data is stored solely on your device and under your control, you can exercise these rights directly in the app or by clearing its data. For any question, contact us at <a href="mailto:kaingeerinckx@hotmail.com">kaingeerinckx@hotmail.com</a>. You also have the right to lodge a complaint with your data protection authority (in Belgium: the Gegevensbeschermingsautoriteit / Autorité de protection des données, www.dataprotectionauthority.be).</p>
+<h2>9. Changes to this policy</h2>
+<p>If we change how Lock-in handles information, we will update this page and the effective date above. Significant changes will also be announced in the app's release notes.</p>
+<h2>10. Contact</h2>
+<p>Kain Geerinckx — <a href="mailto:kaingeerinckx@hotmail.com">kaingeerinckx@hotmail.com</a></p>
+</main>
+<footer><div>© 2026 Kain Geerinckx · Lock-in — Tap. Locked.</div></footer>
+</body></html>
